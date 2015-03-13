@@ -14,3 +14,5 @@ realise that average colour is wrong - dominant colour is the ticket!
 realise the app is a browser hog - use web workers!
 
 implement php file uploader to be used for other modules
+
+use bootstrap for layout because I'm a design fascist and can't work with barebones HTML yet didn't want to spend time on design
