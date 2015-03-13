@@ -1,0 +1,16 @@
+#van Gogh *by von Geg*
+
+##About
+
+##Process
+load image into canvas to determine pixel values. can also save out image
+
+group pixels by chunks
+
+get average colour in chunk
+
+realise that average colour is wrong - dominant colour is the ticket!
+
+realise the app is a browser hog - use web workers!
+
+implement php file uploader to be used for other modules
