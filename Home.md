@@ -2,4 +2,4 @@
 var t;
 
 ##[van Gogh](vangogh)
-Lorem ipsum
+Lorem ipsum dolor sit amet [read more](vangogh)
