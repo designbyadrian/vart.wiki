@@ -33,7 +33,7 @@ which gives me a weighted value of... value. Now let's think about this... I'm f
 ####Web Workers
 [These guys](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/basic_usage) "provide a simple means for web content to run scripts in background threads. The worker thread can perform tasks without interfering with the user interface." So I move half my code into a Worker, and it will run in a separate thread, while the main interface responds to scrolling, and even shows a progress bar (we totally live in the future).
 
-My worker script finally returns a new, much smaller, two-dimensional array, with all new [x,y] coordinates and RGB values, and I paint them all to the canvas.
+My worker script finally returns a new, much smaller, two-dimensional array, with all new [x,y] coordinates and RGB values, and I paint them all to the canvas. Slightly random start and finish coordinates, of course, to transcend the uncanny valley of digital art.
 
 Piece of :cake:!
 
