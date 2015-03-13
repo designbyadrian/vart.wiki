@@ -26,3 +26,4 @@ Stroke thickness as option
 
 Add rough outline to strokes to look more brush-like
 
+Add canvas background pattern to ... canvas... to make it look more painting-y
