@@ -44,14 +44,9 @@ I also decided to use bootstrap for layout because I'm a design fascist and can'
 TD;DR It's done and you can play with it :arrow_right: [here](http://designerslashdeveloper.com/play/vart/vangogh).
 
 ##How to make it better
-Reduce image size first, then I might not need chunks at all
-
-Stroke angle as option
-
-Stroke thickness as option
-
-Add rough outline to strokes to look more brush-like
-
-Add background pattern and reduce opacity of strokes to make vartwork look more painting-y
-
-Make brush strokes follow the path of the object, just like van Gogh's real works. *But that would definitely be over-kill for this project!*
+* Reduce image size first, then blow it up. With these huge pixels I might not need chunks at all!
+* Stroke angle as option
+* Stroke thickness as option (two options? so un-Apple-like)
+* Add rough outline to strokes to look more brush-y
+* Add background pattern and reduce opacity of strokes to make vartwork look more painting-y
+* Make brush strokes follow the path of the object, just like van Gogh's real works. *But that would definitely be over-kill for this project!*
