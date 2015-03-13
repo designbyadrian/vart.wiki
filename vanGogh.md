@@ -5,6 +5,8 @@ Exhibition 1, yay! :tada: my first go at vart. Seeing Jenn's examples with drawi
 
 I thought I could easily turn an image into a series of brush strokes using [HTML Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API). Canvas can also save the image to disk with one command.
 
+TD;DR It's done and you can play with it :arrow_right: [here](http://designerslashdeveloper/play/vangogh).
+
 ##Process
 #####Load image data
 First I need to load the image into the canvas. Simples: `context.drawImage(myImage,0,0)` then this nifty guy that gives me an array of all pixels of the canvas: `context.getImageData(0, 0, w, h)`. Unfortunately, as the values come as RGBA, even a 32*32 image will give me an array of 4096 (red, green, blue, alpha, red, green, blue, alpha etc...).
@@ -39,7 +41,7 @@ Then I realised that `test.jpg` won't due because... well... my three visitors p
 
 I also decided to use bootstrap for layout because I'm a design fascist and can't work with barebones HTML, yet I didn't want to spend time on design. I also can't stand the default `input type="file"` so I found a bootstrap plugin that makes them pretty. Which requires JQuery. Heck, I need AJAX anyway, so JQuery gives me at least two uses.
 
-TD;DR It's done and you can play with it [here](http://designerslashdeveloper/play/vangogh).
+TD;DR It's done and you can play with it :arrow_right: [here](http://designerslashdeveloper/play/vangogh).
 
 ##How to make it better
 Reduce image size first, then I might not need chunks at all
