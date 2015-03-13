@@ -1,4 +1,4 @@
-#Exhibition by von Geg
+#Exhibition *by von Geg*
 var t;
 
 ##[[001] van Gogh](vangogh)
