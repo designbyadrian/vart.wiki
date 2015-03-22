@@ -9,3 +9,6 @@ My vartworks are open-source, feel free to fix my shit if you want ;)
 
 ##[[001] van Gogh](vangogh)
 Thinking of [Vincent van Gogh](http://en.wikipedia.org/wiki/Vincent_van_Gogh) and his nervous/erratic brush-stroke techniques of his most known paintings *"Starry Night", "The Sower"*, and his self-portraits, I thought I could easily turn an image into a series of brush strokes using HTML Canvas [read more](vangogh)
+
+##[002] Dali
+*TBA*
